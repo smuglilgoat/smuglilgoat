@@ -1,5 +1,3 @@
-<img src="https://i.ibb.co/SPFypf8/readme-header.gif" width="100%"/>
-
 ## 👋 About me
 
 <p align="center">
